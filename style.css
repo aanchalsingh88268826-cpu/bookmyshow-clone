@@ -1,0 +1,85 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    padding:6px;
+}
+.fnav {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color:white;
+    background-color: rgb(42, 42, 68);
+}
+.fnav .left {
+    display: flex;
+}
+.left input {
+    margin-inline:11px ;
+    width:420px ;
+    height:33px ;
+    border:none;
+    outline:none;
+    margin-top:16px ;
+    border-radius:2px ;
+    text-align: center;
+}
+.fnav .right {
+    display: flex;
+    margin-top: 15px;
+}
+.right p{
+    margin-inline:22px ;
+    font-size: 22px;
+}
+.right button{
+    margin-inline:22px ;
+    width: 80px;
+    height: 27px;
+    border: none;
+    border-radius: 2px;
+
+
+}
+.right i{
+    margin-inline:22px ;
+    font-size: 22px;
+}
+.sec-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgb(26, 26,48);
+    color: white;
+}
+.sec-nav .s-left {
+    display: flex;
+}
+.sec-nav .s-right {
+    display: flex;
+}
+.s-nav p:hover{
+    color: rgb(245, 70, 90);
+    cursor:pointer;
+    font-weight: 600;
+}
+.s-left p{
+    margin-inline:16px;
+}
+.s-right p{
+    margin-inline:16px ;
+}
+.main img{
+    width: 100%;
+}
+.container{
+    text-align: center;
+    padding:22px;
+}
+.container .card{
+    display:flex;
+    justify-content: center;
+    justify-content: space-around;
+}
+.card img{
+    width: 18%;
+}

@@ -63,7 +63,7 @@
     font-weight: 600;
 }
 .s-left p{
-    margin-inline:16px;
+    margin: inline 16px;
 }
 .s-right p{
     margin-inline:16px ;
@@ -73,7 +73,7 @@
 }
 .container{
     text-align: center;
-    padding:22px;
+    padding:33px;
 }
 .container .card{
     display:flex;
@@ -82,4 +82,25 @@
 }
 .card img{
     width: 18%;
+    margin-block: 15px;
+    border-radius: 5px;
+}
+.Banner img{
+    width: 100%;
+    margin-top: 12px;
+}
+.Premiere {
+    padding:33px;
+    background-color: rgb(8, 8,19);
+    color: white;
+    margin-top: 44px;
+}
+.container h2{
+    margin-right: 900px;
+} 
+.container .card{
+    margin-top: 11px;
+}
+.footer{
+    text-align: center;
 }
